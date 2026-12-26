@@ -6,7 +6,7 @@
 
 This is an RPG about Bonney Lake High School. Our CS Club made it for new freshmen, so they can find the classes and clubs they'd want.
 
-You're Thor, the school's panther, and you sail from island to island. Every island is a club, a sport or a class, and you play what they do there. There are 41 islands and 107 minigames. It runs in the browser on a school Chromebook, and there's nothing to install.
+You're Thor, the school's panther, and you sail from island to island. Every island is a club, a sport or a class, and you play what they do there. There are 41 islands and 107 minigames. It runs in the browser, so there's nothing to install.
 
 <p align="center">
   <a href="https://blhs-island-explorer.vercel.app"><img src="screenshots/begin.webp" width="256" alt="Begin Adventure, opens the game"></a>
@@ -32,7 +32,7 @@ That's the school, and inside it is the Panther's Maw, where every year starts.
 
 ## How it's made
 
-Every island has its own code in Python, and the game calls it. The pixel art is finished by hand, and the piano music is by [Ash](https://github.com/ashwath-polali).
+Every island has its own code in Python, and the game calls it. The piano music is by [Ash](https://github.com/ashwath-polali).
 
 All 41 islands are in [BLHS-Island-Explorer](https://github.com/BLHS-CS-Club/BLHS-Island-Explorer), and so is the lighthouse, the first island everybody in the club builds. If you want to make your own, there are nine small finished minigames to start from and an example for every command.
 
