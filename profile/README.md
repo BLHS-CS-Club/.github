@@ -34,7 +34,9 @@ That's the school, and inside it is the Panther's Maw, where every year starts.
 
 Every island has its own code in Python, and the game calls it. The piano music is by [Ash](https://github.com/ashwath-polali).
 
-All 41 islands are in [BLHS-Island-Explorer](https://github.com/BLHS-CS-Club/BLHS-Island-Explorer), and so is the lighthouse, the first island everybody in the club builds. If you want to make your own, there are nine small finished minigames to start from and an example for every command.
+All 41 islands are in [BLHS-Island-Explorer](https://github.com/BLHS-CS-Club/BLHS-Island-Explorer). If you want to make your own, there are nine small finished minigames to start from and an example for every command.
+
+The first island everybody in the club builds is a lighthouse, and it's in [First-Island](https://github.com/BLHS-CS-Club/First-Island). The map, the pictures and the sounds are done there, and you write the code.
 
 ## MAPVIS
 
